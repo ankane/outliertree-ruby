@@ -2,14 +2,14 @@
 #include <stdexcept>
 #include <vector>
 
-// outliertree
-#include <outlier_tree.hpp>
+// rice
+#include <rice/rice.hpp>
 
 // fix warning
 #undef restrict
 
-// rice
-#include <rice/rice.hpp>
+// outliertree
+#include <outlier_tree.hpp>
 
 using Rice::Hash;
 using Rice::String;
